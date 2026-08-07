@@ -120,7 +120,7 @@ gtkwave encoder_8to3.vcd
 
 ## Author
 
-Your Name
+Lakshmi Prasanna Pogabandi 
 
 ---
 
